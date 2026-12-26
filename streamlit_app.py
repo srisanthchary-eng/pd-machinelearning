@@ -42,10 +42,9 @@ data = {'island': island,
 input_df = pd. DataFrame(data, index= [0])
 input_penguins = pd.concat([input_df, X], axis=0)
 with st.expander('input features'):
- st.write('**Input penguins data**')
-
+ st.write('**Input penguins**')
  input_df
-  st.write('**Combined penguins data**')
-input_penguins
+ st.write('**Combined penguins data**')
+ input_penguins
 
 
