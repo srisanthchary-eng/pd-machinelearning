@@ -4,5 +4,5 @@ import pandas as pd
 st.title('🤖 Machine Learning App')
 
 st.info('This is a app builds a machine learing model!')
-df=pd.read.csv("https://raw.githubusercontent.com/dataprofessor/data/refs/heads/master/penguins_cleaned.csv")
+df=pd.read_csv("https://raw.githubusercontent.com/dataprofessor/data/refs/heads/master/penguins_cleaned.csv")
 df
