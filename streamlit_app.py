@@ -22,5 +22,5 @@ with st.expander('data visulization'):
 
  st.scatter_chart(data=df,x='bill_length_mm',y='body_mass_g',color='species')
 
-with st.sidear:
+with st.sidebar:
  st.header('input feature')
