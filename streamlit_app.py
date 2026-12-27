@@ -75,7 +75,7 @@ y
 # Model training 
 # train the ml model
 clf =RandomForestClassifier()
-clf.fit(X_raw,y)
+clf.fit(df_penguins,y)
 
 # apply model to make predictions
 predition = clf.predict(input_row)
