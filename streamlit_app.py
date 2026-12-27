@@ -79,7 +79,7 @@ clf.fit(X,y)
 
 # apply model to make predictions
 predition = clf.predict(input_row)
-predition_proba = clf.predicts_proba(input_row)
+predition_proba = clf.predict_proba(input_row)
 
 predition_proba
 
