@@ -51,7 +51,8 @@ with st.expander('input features'):
 # encode x
 encode =['island','sex']
 df_penguins=pd.get_dummies(input_penguins,prefix=encode)
-df_penguins[:1]
+X=df_penguins[1:]
+input_row = df_penguins[:1]
 
 # encode y
 target_mapper ={'Adelie':0,
@@ -75,7 +76,7 @@ y
 # Model training 
 # train the ml model
 clf =RandomForestClassifier()
-clf.fit(df_penguins,y)
+clf.fit(X,y)
 
 # apply model to make predictions
 predition = clf.predict(input_row)
