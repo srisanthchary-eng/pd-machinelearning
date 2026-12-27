@@ -88,7 +88,13 @@ df_prediction_proba.columns=['Adelie',
 df_prediction_proba.rename(columns={ 0:'Adelie',
                                     1:'Chinstrap',
                                     2:'Gentoo'})
+ 
+#  Display predition species
+st.subheader('Predicted Species')
 df_prediction_proba
+penguind_spacies= np.array(['Adelie','Chinstrap','Gentoo'])
+st.suceaa(str(penguins_species[prediction][0]))
+
  
 
 
