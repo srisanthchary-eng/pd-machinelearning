@@ -10,13 +10,8 @@ with st.expander("Data"):
  df=pd.read_csv("https://raw.githubusercontent.com/dataprofessor/data/refs/heads/master/penguins_cleaned.csv")
  df
 
-st.write("**X**")
-X_raw=df.drop('species',axis=1)
-X_raw
-
-st.write('**y**')
-y_raw=df.species
-y_raw
+X_raw = df.drop('species', axis=1)
+y_raw = df['species']
 
 
 with st.expander('data visulization'):
@@ -66,12 +61,13 @@ y=y_raw.apply(target_encode)
 y
 y_raw
 
+with st.expander('Data Preparation'):
+    st.write('Encoded X')
+    st.dataframe(input_row)
 
-with st.expander('data preparation'):
- st.write('**Encode X (input penguin)**')
- input_row
-st.write('**Encoded y**')
-y
+    st.write('Encoded y')
+    st.dataframe(y)
+ 
 
 # Model training 
 # train the ml model
