@@ -1,5 +1,6 @@
 import streamlit as st
 import pandas as pd
+import sklearn.ensemble import RandomForestClassifier
 
 st.title('🤖 Machine Learning App')
 
@@ -65,10 +66,22 @@ y
 y_raw
 
 
-with st.expander('data visulization')
+with st.expander('data preparation'):
  st.write('**Encode X (input penguin)**')
  input_row
 st.write('**Encoded y**')
 y
+
+# Model training 
+# train the ml model
+clf =RandomForestClassifier()
+clf.fit(X_raw,y)
+
+# apply model to make predictions
+predition = clf.predict(input_row)
+predition_proba = clf.predicts_proba(input_row)
+
+predition_proba
+
 
 
