@@ -8,7 +8,7 @@ st.info('This is a app builds a machine learing model!')
 with st.expander("Data"):
  st.write("**Raw data**")
  df=pd.read_csv("https://raw.githubusercontent.com/dataprofessor/data/refs/heads/master/penguins_cleaned.csv")
- df
+ st.dataframe(df.drop('species', axis=1))
 
 X_raw = df.drop('species', axis=1)
 y_raw = df['species']
