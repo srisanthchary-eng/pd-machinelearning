@@ -10,12 +10,12 @@ with st.expander("Data"):
  df
 
 st.write("**X**")
-X=df.drop('species',axis=1)
-X
+X_raw=df.drop('species',axis=1)
+X_raw
 
 st.write('**y**')
-y=df.species
-y
+y_raw=df.species
+y_raw
 
 
 with st.expander('data visulization'):
@@ -40,16 +40,28 @@ data = {'island': island,
 'body_mass_g': body_mass_g,
 'sex': gender}
 input_df = pd. DataFrame(data, index= [0])
-input_penguins = pd.concat([input_df, X], axis=0)
+input_penguins = pd.concat([input_df, X_raw], axis=0)
+# encode x
+encode =['island','sex']
+df_penguins=pd.get_dummies(input_penguins,prefix=encode)
+df_penguins[:1]
+
+# encode y
+target_mapper ={'Adelie':0,
+                'Chinstrap':1,
+                'Gentoo':2}
+
+def target_encode(val):
+ return target_mapper[val]
+
+
+
 with st.expander('input features'):
  st.write('**Input penguins**')
  input_df
  st.write('**Combined penguins data**')
  input_penguins
-# encode
-encode =['island','sex']
-df_penguins=pd.get_dummies(input_penguins,prefix=encode)
-df_penguins[:1]
-
+ st.write('**Encode input penguin**')
+ 
 
 
