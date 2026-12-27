@@ -1,7 +1,6 @@
 import streamlit as st
 import pandas as pd
-import sklearn.ensemble import RandomForestClassifier
-
+from sklearn.ensemble import RandomForestClassifier
 st.title('🤖 Machine Learning App')
 
 st.info('This is a app builds a machine learing model!')
