@@ -119,7 +119,7 @@ st.dataframe(df_prediction_proba,
 
 
 penguind_spacies= np.array(['Adelie','Chinstrap','Gentoo'])
-st.sucess(str(penguins_species[prediction][0]))
+st.success(str(penguins_species[prediction][0]))
 
  
 
